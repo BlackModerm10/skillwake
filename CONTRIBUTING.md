@@ -30,7 +30,7 @@ claude plugin validate .
 
 - Tests use `node:test` and a throwaway `SKILLWAKE_HOME`, so they never touch your real `~/.claude`.
 - A test checks that every bundled profile is valid and can be found.
-- CI runs on Windows, macOS and Linux with Node 18 to 24.
+- CI runs Node 18 to 24 on Linux, plus Node 18 on Windows and Node 24 on macOS.
 
 ## Rules for code changes
 

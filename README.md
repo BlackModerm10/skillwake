@@ -204,7 +204,7 @@ npm test        # 43 tests with node:test, no dependencies
 claude plugin validate .
 ```
 
-CI runs the tests on Windows, macOS and Linux with Node 18, 20, 22 and 24. See [CONTRIBUTING.md](CONTRIBUTING.md). The most useful contribution is new profiles for more stacks.
+CI runs the tests with Node 18, 20, 22 and 24 on Linux, Node 18 on Windows and Node 24 on macOS. See [CONTRIBUTING.md](CONTRIBUTING.md). The most useful contribution is new profiles for more stacks.
 
 ## License
 

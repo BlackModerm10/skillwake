@@ -204,7 +204,7 @@ npm test        # 43 tests con node:test, sin dependencias
 claude plugin validate .
 ```
 
-La CI ejecuta los tests en Windows, macOS y Linux con Node 18, 20, 22 y 24. Más detalles en [CONTRIBUTING.md](CONTRIBUTING.md). La contribución más útil son perfiles para más stacks.
+La CI ejecuta los tests con Node 18, 20, 22 y 24 en Linux, Node 18 en Windows y Node 24 en macOS. Más detalles en [CONTRIBUTING.md](CONTRIBUTING.md). La contribución más útil son perfiles para más stacks.
 
 ## Licencia
 
