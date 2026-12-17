@@ -1,0 +1,36 @@
+{
+  "description": "Applies the project's profile on first session, reports what is active, and hints when a prompt needs a sleeping profile",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/scripts/skillwake.mjs",
+              "hook"
+            ],
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/scripts/skillwake.mjs",
+              "prompt-hook"
+            ],
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

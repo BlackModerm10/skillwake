@@ -1,0 +1,14 @@
+{
+  "name": "skillwake",
+  "owner": {
+    "name": "BlackModerm"
+  },
+  "plugins": [
+    {
+      "name": "skillwake",
+      "source": "./",
+      "description": "Per-project profiles for Claude Code plugins, skills and agents: less context, better tools for each project."
+    }
+  ],
+  "description": "skillwake: per-project profiles for Claude Code plugins, skills and agents"
+}

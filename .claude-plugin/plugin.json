@@ -1,0 +1,28 @@
+{
+  "name": "skillwake",
+  "displayName": "skillwake",
+  "version": "1.0.0",
+  "description": "Keep a big library of plugins, skills and agents asleep and wake only what each project needs: auto-detects the project type, tells you what is active, hints sleeping profiles from your prompt, and measures real context use. Needs Node.js 18+.",
+  "author": {
+    "name": "BlackModerm",
+    "url": "https://github.com/BlackModerm10"
+  },
+  "homepage": "https://github.com/BlackModerm10/skillwake",
+  "repository": "https://github.com/BlackModerm10/skillwake",
+  "documentationUrl": "https://github.com/BlackModerm10/skillwake#readme",
+  "supportUrl": "https://github.com/BlackModerm10/skillwake/issues",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "plugins",
+    "agents",
+    "context",
+    "profiles",
+    "tokens",
+    "productivity"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "network": {
+    "hosts": []
+  }
+}

@@ -1,0 +1,414 @@
+{
+  "_note": "Bundled profiles. Plugin names match any marketplace (name before '@'). Add or override profiles, and set your own 'base', in ~/.claude/skillwake/profiles.json. Items that are not installed are skipped and reported.",
+  "base": {
+    "plugins": [],
+    "skills": [],
+    "agents": []
+  },
+  "profiles": {
+    "web": {
+      "description": "Websites and web apps (HTML/CSS/JS, any framework)",
+      "detect": [
+        "index.html",
+        "package.json",
+        "vite.config.*",
+        "astro.config.*",
+        "next.config.*",
+        "nuxt.config.*",
+        "svelte.config.*"
+      ],
+      "plugins": [
+        "chrome-devtools-mcp",
+        "frontend-design",
+        "typescript-lsp",
+        "playwright"
+      ],
+      "keywords": [
+        "html",
+        "css",
+        "website",
+        "web page",
+        "landing page",
+        "página web",
+        "sitio web"
+      ]
+    },
+    "react": {
+      "description": "React / Next.js",
+      "detect": [
+        {
+          "file": "package.json",
+          "contains": "\"react\""
+        }
+      ],
+      "includes": [
+        "web"
+      ],
+      "plugins": [
+        "vercel"
+      ],
+      "keywords": [
+        "react",
+        "next.js",
+        "nextjs"
+      ]
+    },
+    "shopify": {
+      "description": "Shopify themes (Liquid) and Shopify apps",
+      "detect": [
+        "layout/theme.liquid",
+        "config/settings_schema.json",
+        "shopify.app.toml",
+        "*/layout/theme.liquid"
+      ],
+      "includes": [
+        "web"
+      ],
+      "plugins": [
+        "shopify-ai-toolkit",
+        "liquid-skills"
+      ],
+      "keywords": [
+        "shopify",
+        "liquid"
+      ]
+    },
+    "wordpress": {
+      "description": "WordPress / PHP sites",
+      "detect": [
+        "wp-config.php",
+        "wp-content",
+        {
+          "file": "style.css",
+          "contains": "Theme Name:"
+        }
+      ],
+      "plugins": [
+        "php-lsp"
+      ],
+      "keywords": [
+        "wordpress",
+        "woocommerce"
+      ]
+    },
+    "laravel": {
+      "description": "Laravel",
+      "detect": [
+        "artisan"
+      ],
+      "plugins": [
+        "php-lsp",
+        "laravel-boost"
+      ],
+      "keywords": [
+        "laravel",
+        "eloquent"
+      ]
+    },
+    "mobile-expo": {
+      "description": "React Native / Expo apps",
+      "detect": [
+        {
+          "file": "package.json",
+          "contains": "\"expo\""
+        },
+        "app.json"
+      ],
+      "plugins": [
+        "expo",
+        "typescript-lsp"
+      ],
+      "keywords": [
+        "expo",
+        "react native"
+      ]
+    },
+    "ios": {
+      "description": "Swift / iOS / macOS",
+      "detect": [
+        "Package.swift",
+        "*.xcodeproj"
+      ],
+      "plugins": [
+        "swift-lsp"
+      ],
+      "keywords": [
+        "swift",
+        "swiftui",
+        "xcode",
+        "ios app"
+      ]
+    },
+    "android": {
+      "description": "Kotlin / Android",
+      "detect": [
+        "build.gradle.kts",
+        "settings.gradle.kts"
+      ],
+      "plugins": [
+        "kotlin-lsp"
+      ],
+      "keywords": [
+        "kotlin",
+        "android",
+        "jetpack compose"
+      ]
+    },
+    "rust": {
+      "description": "Rust",
+      "detect": [
+        "Cargo.toml"
+      ],
+      "plugins": [
+        "rust-analyzer-lsp"
+      ],
+      "keywords": [
+        "rust",
+        "cargo"
+      ]
+    },
+    "python": {
+      "description": "Python",
+      "detect": [
+        "pyproject.toml",
+        "requirements.txt",
+        "setup.py",
+        "Pipfile"
+      ],
+      "plugins": [
+        "pyright-lsp"
+      ],
+      "keywords": [
+        "python",
+        "django",
+        "flask",
+        "fastapi",
+        "pandas"
+      ]
+    },
+    "go": {
+      "description": "Go",
+      "detect": [
+        "go.mod"
+      ],
+      "plugins": [
+        "gopls-lsp"
+      ],
+      "keywords": [
+        "golang"
+      ]
+    },
+    "java": {
+      "description": "Java",
+      "detect": [
+        "pom.xml",
+        "build.gradle"
+      ],
+      "plugins": [
+        "jdtls-lsp"
+      ],
+      "keywords": [
+        "java",
+        "spring boot"
+      ]
+    },
+    "cpp": {
+      "description": "C / C++",
+      "detect": [
+        "CMakeLists.txt",
+        "meson.build",
+        "*.vcxproj"
+      ],
+      "plugins": [
+        "clangd-lsp"
+      ],
+      "keywords": [
+        "c++",
+        "cmake"
+      ]
+    },
+    "dotnet": {
+      "description": "C# / .NET",
+      "detect": [
+        "*.sln",
+        "*.csproj"
+      ],
+      "plugins": [
+        "csharp-lsp",
+        "microsoft-docs"
+      ],
+      "keywords": [
+        "c#",
+        ".net",
+        "dotnet",
+        "asp.net"
+      ]
+    },
+    "windows": {
+      "description": "Windows / Microsoft APIs (Win32, DirectX, Media Foundation)",
+      "detect": [
+        {
+          "file": "Cargo.lock",
+          "contains": "name = \"windows\""
+        },
+        "*.vcxproj"
+      ],
+      "plugins": [
+        "microsoft-docs"
+      ],
+      "keywords": [
+        "win32",
+        "directx",
+        "direct3d",
+        "media foundation",
+        "windows api"
+      ]
+    },
+    "lua": {
+      "description": "Lua",
+      "detect": [
+        "*.rockspec",
+        ".luarc.json"
+      ],
+      "plugins": [
+        "lua-lsp"
+      ],
+      "keywords": [
+        "lua"
+      ]
+    },
+    "ruby": {
+      "description": "Ruby",
+      "detect": [
+        "Gemfile"
+      ],
+      "plugins": [
+        "ruby-lsp"
+      ],
+      "keywords": [
+        "ruby",
+        "rails"
+      ]
+    },
+    "supabase": {
+      "description": "Supabase",
+      "detect": [
+        "supabase/config.toml"
+      ],
+      "plugins": [
+        "supabase"
+      ],
+      "keywords": [
+        "supabase"
+      ]
+    },
+    "firebase": {
+      "description": "Firebase",
+      "detect": [
+        "firebase.json"
+      ],
+      "plugins": [
+        "firebase"
+      ],
+      "keywords": [
+        "firebase",
+        "firestore"
+      ]
+    },
+    "prisma": {
+      "description": "Prisma ORM",
+      "detect": [
+        "prisma/schema.prisma"
+      ],
+      "plugins": [
+        "prisma"
+      ],
+      "keywords": [
+        "prisma"
+      ]
+    },
+    "stripe": {
+      "description": "Stripe payments",
+      "detect": [
+        {
+          "file": "package.json",
+          "contains": "\"stripe\""
+        }
+      ],
+      "plugins": [
+        "stripe"
+      ],
+      "keywords": [
+        "stripe"
+      ]
+    },
+    "terraform": {
+      "description": "Terraform / IaC",
+      "detect": [
+        "*.tf",
+        "**/*.tf"
+      ],
+      "plugins": [
+        "terraform"
+      ],
+      "keywords": [
+        "terraform"
+      ]
+    },
+    "cloudflare": {
+      "description": "Cloudflare Workers",
+      "detect": [
+        "wrangler.toml",
+        "wrangler.jsonc"
+      ],
+      "plugins": [
+        "cloudflare"
+      ],
+      "keywords": [
+        "cloudflare",
+        "workers"
+      ]
+    },
+    "github": {
+      "description": "Repos with GitHub workflows and PRs",
+      "detect": [
+        ".github"
+      ],
+      "plugins": [
+        "github",
+        "pr-review-toolkit"
+      ],
+      "keywords": [
+        "pull request",
+        "github actions"
+      ]
+    },
+    "design": {
+      "description": "Visual design work (no auto-detect)",
+      "plugins": [
+        "frontend-design"
+      ],
+      "keywords": [
+        "ui design",
+        "ux",
+        "redesign",
+        "rediseño",
+        "diseño",
+        "logo",
+        "mockup"
+      ]
+    },
+    "research": {
+      "description": "Research and docs (no auto-detect)",
+      "plugins": [
+        "context7"
+      ],
+      "keywords": [
+        "research",
+        "investiga",
+        "documentation",
+        "documentación"
+      ]
+    }
+  }
+}
