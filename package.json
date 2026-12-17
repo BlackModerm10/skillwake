@@ -1,6 +1,6 @@
 {
   "name": "skillwake",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Per-project profiles for Claude Code plugins, skills and agents",
   "type": "module",
   "bin": { "skillwake": "scripts/skillwake.mjs" },

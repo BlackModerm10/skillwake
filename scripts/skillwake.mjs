@@ -154,7 +154,8 @@ export function installedPlugins() {
 }
 const resolvePlugin = (name) => installedPlugins().find((p) => p.id === name || p.name === name)?.id;
 const skillExists = (name, root) => [path.join(home(), "skills", name), path.join(root, ".claude", "skills", name)].some((d) => fs.existsSync(path.join(d, "SKILL.md")));
-const agentLib = () => config().agentsLibrary || path.join(dataDir(), "agents");
+const tilde = (p) => (p && /^~(?=$|[\\/])/.test(p) ? path.join(os.homedir(), p.slice(1)) : p);
+const agentLib = () => tilde(config().agentsLibrary) || path.join(dataDir(), "agents");
 const agentInLib = (name) => fs.existsSync(path.join(agentLib(), `${name}.md`));
 
 // ---------- per-project state ----------

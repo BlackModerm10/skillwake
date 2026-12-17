@@ -200,7 +200,7 @@ skillwake uses only documented Claude Code settings. It patches nothing and does
 ## Development
 
 ```
-npm test        # 42 tests with node:test, no dependencies
+npm test        # 43 tests with node:test, no dependencies
 claude plugin validate .
 ```
 

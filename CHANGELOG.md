@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (2026-12-17)
+
+- `agentsLibrary` in `config.json` now accepts a path that starts with `~`, as the README shows.
+
 ## 1.0.0 (2026-12-16)
 
 First public release.

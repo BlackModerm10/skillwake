@@ -1,7 +1,7 @@
 {
   "name": "skillwake",
   "displayName": "skillwake",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Keep a big library of plugins, skills and agents asleep and wake only what each project needs: auto-detects the project type, tells you what is active, hints sleeping profiles from your prompt, and measures real context use. Needs Node.js 18+.",
   "author": {
     "name": "BlackModerm",

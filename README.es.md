@@ -200,7 +200,7 @@ Solo usa ajustes documentados de Claude Code. No parchea nada ni depende de deta
 ## Desarrollo
 
 ```
-npm test        # 42 tests con node:test, sin dependencias
+npm test        # 43 tests con node:test, sin dependencias
 claude plugin validate .
 ```
 

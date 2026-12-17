@@ -553,3 +553,14 @@ test("hooks.json runs exactly as declared (exec form, no shell) and answers vali
     assert.ok(out.hookSpecificOutput.additionalContext.length < 10000, "under the 10k additionalContext cap");
   }
 });
+
+test("agentsLibrary accepts ~ like the README shows", () => {
+  const lib = fs.mkdtempSync(path.join(os.homedir(), ".skillwake-test-"));
+  try {
+    w(path.join(lib, "tilde-agent.md"), "---\nname: tilde-agent\ndescription: t\n---\n");
+    w(path.join(H, "skillwake", "config.json"), JSON.stringify({ agentsLibrary: "~/" + path.basename(lib) }));
+    const r = S.apply(proj, { profiles: [], on: ["tilde-agent"] });
+    assert.deepEqual(r.unknown, []);
+    assert.ok(fs.existsSync(path.join(proj, ".claude", "agents", "tilde-agent.md")));
+  } finally { fs.rmSync(lib, { recursive: true, force: true }); }
+});
